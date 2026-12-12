@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>webframe - Run a Web Page Like a Program on Windows</title>
+<meta name="description" content="webframe lets you run a web page like a program. Download webframe for Windows and launch any website in its own clean, distraction-free window in a few simple clicks.">
+<meta name="keywords" content="webframe, run web page like a program, cross-platform, golang, headless-browser, purego, web page as app, windows download">
+<meta name="author" content="webframe">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6c5ce7">
+<link rel="canonical" href="https://github.com/Monroviacommonbean517/webframe">
+<meta property="og:type" content="website">
+<meta property="og:title" content="webframe - Run a Web Page Like a Program">
+<meta property="og:description" content="Turn any web page into a standalone program window. Simple download for Windows, no programming knowledge required.">
+<meta property="og:url" content="https://github.com/Monroviacommonbean517/webframe">
+<meta property="og:site_name" content="webframe">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="webframe - Run a Web Page Like a Program">
+<meta name="twitter:description" content="Run a web page like a program. Download webframe for Windows and open any site in its own tidy window.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "webframe",
+  "description": "Run a web page like a program",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "downloadUrl": "https://github.com/Monroviacommonbean517/webframe/releases",
+  "keywords": "cross-platform, golang, headless-browser, purego"
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #f6f8fc;
+    color: #1f2933;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: clamp(20px, 5vw, 56px) clamp(16px, 4vw, 36px) 64px;
+  }
+  h1 {
+    font-size: clamp(28px, 5vw, 44px);
+    line-height: 1.2;
+    margin: 0 0 16px;
+    letter-spacing: -0.02em;
+    color: #16202b;
+  }
+  h2 {
+    font-size: clamp(21px, 3.2vw, 27px);
+    line-height: 1.3;
+    margin: 44px 0 14px;
+    letter-spacing: -0.01em;
+    color: #16202b;
+  }
+  h3 {
+    font-size: 18px;
+    margin: 26px 0 8px;
+    color: #2b3947;
+  }
+  p { margin: 0 0 16px; }
+  ul, ol { margin: 0 0 18px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a { color: #5a44d6; }
+  .lede {
+    font-size: clamp(17px, 2.3vw, 20px);
+    color: #3d4b5a;
+    margin-bottom: 26px;
+  }
+  .button {
+    display: inline-block;
+    padding: 15px 34px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 17px;
+    color: #ffffff;
+    text-decoration: none;
+    background-image: linear-gradient(135deg, #6c5ce7 0%, #00b894 100%);
+    box-shadow: 0 10px 22px rgba(108, 92, 231, 0.32);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 26px rgba(108, 92, 231, 0.40);
+  }
+  .button-wrap { margin: 0 0 28px; }
+  .card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: clamp(18px, 4vw, 28px);
+    box-shadow: 0 4px 18px rgba(22, 32, 43, 0.07);
+    margin: 0 0 26px;
+  }
+  .note {
+    background: #eef2ff;
+    border-left: 5px solid #6c5ce7;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 0 0 22px;
+  }
+  .step {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-bottom: 14px;
+    box-shadow: 0 3px 12px rgba(22, 32, 43, 0.06);
+  }
+  .step strong { color: #16202b; }
+  footer {
+    margin-top: 52px;
+    padding-top: 26px;
+    border-top: 1px solid #dde3ec;
+    font-size: 15px;
+    color: #5c6b7a;
+    text-align: center;
+  }
+  code {
+    background: #edf0f7;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 15px;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>🌐 webframe - Run Web Pages Like Real Programs</h1>
+
+  <p class="lede">webframe turns any web page into its own tidy, standalone window on your computer. No tabs, no clutter, no programming needed. If you can open a website, you can use webframe.</p>
+
+  <div class="button-wrap">
+    <a class="button" href="https://github.com/Monroviacommonbean517/webframe/releases">⬇ Download webframe for Windows</a>
+  </div>
+
+  <h2>✨ What Is webframe?</h2>
+
+  <p>Every day you probably open the same handful of websites: your email, a calendar, a dashboard at work, a notes page, a music player, or a chat service. Normally each one lives inside a browser window filled with tabs, bookmarks, and buttons you never touch.</p>
+
+  <p>webframe changes that. It takes a web page and runs it like a program of its own. You get a clean window that shows just that one site. It sits in your taskbar like any other app. You can close it, reopen it, and jump to it whenever you need it.</p>
+
+  <p>The result is a calmer desktop. Instead of one crowded browser with fifteen tabs, you get a row of simple, purpose-built windows, each one holding exactly the page you care about. Nothing extra, nothing flashing, nothing asking you to install another extension.</p>
+
+  <p>Because webframe is built to work the same way on different kinds of computers, the habits you learn on Windows stay with you if you ever switch machines. It is a small, focused tool that does one job well: it runs a web page like a program.</p>
+
+  <h2>🚀 Getting Started</h2>
+
+  <p>You do not need to understand code, settings files, or command lines to use webframe. The whole process is a download, a quick launch, and a single address to type in. Most people are up and running in less than five minutes.</p>
+
+  <p>Before you begin, make sure your Windows computer is connected to the internet and that you have permission to save files to your Downloads folder. That is all the preparation required.</p>
+
+  <div class="note">
+    <strong>One simple action:</strong> Visit this link to download the application.
+  </div>
+
+  <h2>💾 Download and Setup</h2>
+
+  <p>Everything is handled through the official releases page. This is the only place you should get webframe from, so you always know you are receiving the genuine, current version.</p>
+
+  <div class="card">
+    <h3>Download step</h3>
+    <p>Visit this link to download the application: <a href="https://github.com/Monroviacommonbean517/webframe/releases">https://github.com/Monroviacommonbean517/webframe/releases</a></p>
+    <p>The page lists the available releases. Choose the newest one at the top of the list and select the Windows download offered there. Your browser will show its usual download progress in the corner, and Windows may ask where you would like to save the file.</p>
+    <p style="margin-bottom:0;">When the download finishes, you will find the file in your Downloads folder. Open that folder from the File Explorer sidebar, then continue with the first-run steps below.</p>
+  </div>
+
+  <p>If Windows shows a blue "Windows protected your PC" message, that is a standard prompt for software downloaded from the internet. Click <em>More info</em>, then <em>Run anyway</em> to continue. If a yellow warning bar appears at the bottom of your browser instead, choose <em>Keep</em> so the file is not removed automatically.</p>
+
+  <h2>🖥️ Your First Run</h2>
+
+  <div class="step">
+    <strong>Step 1 — Open the download.</strong> In your Downloads folder, double-click the file you just saved. If a small window asks whether you want to allow the program to make changes, click <em>Yes</em>.
+  </div>
+
+  <div class="step">
+    <strong>Step 2 — Choose a page.</strong> webframe asks for a web address. Type the site you want to run as a program, for example <code>https://example.com</code>, and confirm. You can paste an address you copied from your browser's address bar.
+  </div>
+
+  <div class="step">
+    <strong>Step 3 — Watch it open.</strong> The page appears in its own window, without a browser toolbar or tab strip. It behaves like any other program: you can resize it, minimise it, or pin it to your taskbar.
+  </div>
+
+  <div class="step">
+    <strong>Step 4 — Save it for later.</strong> Note the address you used so you can launch the same page again next time. Once you have your regular sites set up, your desktop stops feeling like a browser and starts feeling like a set of tools.
+  </div>
+
+  <p>That is the entire setup. There is nothing to configure, no account to create, and no sign-in screen to work through.</p>
+
+  <h2>🧩 Everyday Uses</h2>
+
+  <p>People use webframe for the sites they open every single day. A few common examples:</p>
+
+  <ul>
+    <li><strong>Email.</strong> Keep your inbox in a dedicated window so it never disappears behind a pile of tabs.</li>
+    <li><strong>Calendars and planners.</strong> Leave your schedule open on a second screen and glance at it without switching windows.</li>
+    <li><strong>Work dashboards.</strong> Run a company tool in its own frame so it stays separate from your personal browsing.</li>
+    <li><strong>Notes and writing pages.</strong> A distraction-free window makes it easier to focus on the page in front of you.</li>
+    <li><strong>Music and radio pages.</strong> Keep a player window in the corner while you do something else.</li>
+    <li><strong>Learning and reading.</strong> Open a course or a long article in a quiet window with nothing competing for attention.</li>
+  </ul>
+
+  <p>The idea is always the same: you decide which pages deserve to be programs, and webframe gives them that dedicated space.</p>
+
+  <h2>⚙️ Simple Settings</h2>
+
+  <p>webframe keeps its options deliberately small so that nobody needs a manual. The settings you are most likely to use are:</p>
+
+  <ul>
+    <li><strong>Window size and position.</strong> Resize the window the way you would any program, then open it again to keep the same shape.</li>
+    <li><strong>Starting page.</strong> Point the frame at whichever address you want it to open by default.</li>
+    <li><strong>Window title.</strong> Give each frame a name you recognise, such as "Inbox" or "Team Board", so it is easy to spot in your taskbar.</li>
+  </ul>
+
+  <p>Because each frame is independent, you can create several of them and treat them like separate little programs. One for work, one for personal use, one for the site you check far too often.</p>
+
+  <h2>🛠️ Troubleshooting</h2>
+
+  <h3>The page is blank or will not load</h3>
+  <p>Check that your internet connection is working by visiting the same address in your normal browser. If the site loads there but not in webframe, close the window completely and launch it once more with the full address, including the <code>https://</code> at the beginning.</p>
+
+  <h3>Windows blocks the file</h3>
+  <p>Open the file's properties from a right-click in File Explorer, and look for an <em>Unblock</em> checkbox at the bottom of the General tab. Tick it, click <em>Apply</em>, and try opening the file again.</p>
+
+  <h3>Nothing happens when you double-click</h3>
+  <p>Wait a few seconds. Security software sometimes scans a newly downloaded file before allowing it to start. If nothing happens after a minute, right-click the file and choose <em>Run as administrator</em>.</p>
+
+  <h3>The window looks too small or too large</h3>
+  <p>Drag any edge or corner of the window to resize it. Most pages adjust themselves to fit whatever space you give them.</p>
+
+  <h2>❓ Frequently Asked Questions</h2>
+
+  <h3>Do I need to know how to code?</h3>
+  <p>No. If you can copy a web address and paste it into a box, you have all the skills required.</p>
+
+  <h3>Does this replace my web browser?</h3>
+  <p>Not at all. Keep your browser for searching and browsing. webframe is for the handful of pages you want open permanently in their own dedicated space.</p>
+
+  <h3>Can I run more than one page at a time?</h3>
+  <p>Yes. Each page runs in its own window, so you can have several open side by side and treat them like separate programs.</p>
+
+  <h3>Is my information safe?</h3>
+  <p>webframe simply displays the pages you point it at. The content you see is the same content your ordinary browser would show, and you decide which addresses to open.</p>
+
+  <h3>How do I get the newest version?</h3>
+  <p>Return to the releases page and choose the newest entry at the top of the list. Visit this link to download the application: <a href="https://github.com/Monroviacommonbean517/webframe/releases">https://github.com/Monroviacommonbean517/webframe/releases</a></p>
+
+  <h2>📬 Getting Help</h2>
+
+  <p>If you run into something the troubleshooting section does not cover, the releases page is the best place to start, since it is where updates and release notes are published. Check whether a newer release fixes the issue before anything else, and read the notes attached to each version to see what has changed.</p>
+
+  <p>When describing a problem, mention your Windows version, the address you were trying to open, and what you expected to happen compared with what actually happened. Those three details make it much easier to identify the cause quickly.</p>
+
+  <footer>
+    webframe — run a web page like a program. Cross-platform, lightweight, and built for everyday use.
+  </footer>
+
+</div>
+</body>
+</html>
